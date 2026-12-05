@@ -192,7 +192,7 @@ function summaryCsv() {
 }
 function downloadSummary() {
   const blob = new Blob([summaryCsv()], { type: 'text/csv;charset=utf-8' });
-  const a = el('a', { href: URL.createObjectURL(blob), download: `demtse-summary-${new Date().toISOString().slice(0, 10)}.csv` });
+  const a = el('a', { href: URL.createObjectURL(blob), download: `dimts-summary-${new Date().toISOString().slice(0, 10)}.csv` });
   document.body.append(a);
   a.click();
   setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 1000);

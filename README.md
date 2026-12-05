@@ -1,12 +1,12 @@
-# Demtse · ድምፅ ("voice")
+# Dimts · ድምፅ ("voice")
 
 **A hidden, voice-first way for women in Ethiopia to reach GBV support safely, in their own language, on any phone.**
-BRUH-Enat Women's Tech Innovation Hackathon 2026 · **Track 01: Reporting GBV & Accessing Support** · Team Demtse
+BRUH-Enat Women's Tech Innovation Hackathon 2026 · **Track 01: Reporting GBV & Accessing Support** · Team Dimts
 
 > 58% of Ethiopian women who experienced physical or sexual violence neither sought help nor told anyone. Of those who did seek help, 1% or fewer reached a lawyer, a doctor or a social worker.
 > (2024–25 Ethiopia Demographic and Health Survey, Final Report FR399, p. 367)
 
-To anyone else, Demtse is a recipe site. Behind **Tips**, a woman can say or tap what she needs, see the right services near her (starting with the free **7711** legal-aid line), and, only if she ticks consent, ask a trained person to call her back at a time that is safe. Her request is **locked on her phone** before it leaves; our server cannot read it. She gets a code to check or **delete** it, and it is deleted automatically after 30 days. Women with basic phones get the same help through **USSD**.
+To anyone else, Dimts is a recipe site. Behind **Tips**, a woman can say or tap what she needs, see the right services near her (starting with the free **7711** legal-aid line), and, only if she ticks consent, ask a trained person to call her back at a time that is safe. Her request is **locked on her phone** before it leaves; our server cannot read it. She gets a code to check or **delete** it, and it is deleted automatically after 30 days. Women with basic phones get the same help through **USSD**.
 
 All demo data is synthetic. No real survivor information is collected or used.
 
@@ -21,7 +21,7 @@ All demo data is synthetic. No real survivor information is collected or used.
   <img src="docs/img/6-directory.png" width="390" alt="The frontline service directory">
 </p>
 
-![How Demtse works](docs/img/architecture.png)
+![How Dimts works](docs/img/architecture.png)
 
 ---
 
@@ -37,7 +37,7 @@ npm start
 
 | Open | What it is |
 |---|---|
-| http://localhost:3000/ | **Her side.** A recipe site. Press **ምክሮች · Tips** to open Demtse |
+| http://localhost:3000/ | **Her side.** A recipe site. Press **ምክሮች · Tips** to open Dimts |
 | http://localhost:3000/inbox.html | **The service's side.** Service ID `ewla-demo`, password `demtse-demo-2026`, passphrase `safe-voice-demo` |
 | http://localhost:3000/ussd.html | **USSD simulator** for basic phones (dial, then reply with numbers) |
 | http://localhost:3000/directory.html | **Service directory for frontline workers:** filter by region and need, confirmed only, print a paper copy, works offline |
@@ -66,7 +66,7 @@ GitHub Actions runs all of them on every push (`.github/workflows/test.yml`).
 
 ### Safety, Privacy & Do No Harm (30%)
 
-| Risk | What Demtse does | Where |
+| Risk | What Dimts does | Where |
 |---|---|---|
 | Someone sees the app on her phone | Looks and is named like a recipe site (title, icon, first screen, app name) | `public/index.html`, `manifest.webmanifest` |
 | Someone walks in | **Quick exit** on every screen (button or **Esc**): wipes this site's storage and cache in the browser (`Clear-Site-Data`) and lands on a recipe. Back does not return | `public/js/app.js` `quickExit`, `server/app.js` `/exit` |
@@ -177,7 +177,7 @@ Full threat model: [docs/THREAT_MODEL.md](docs/THREAT_MODEL.md).
 
 Code: MIT ([LICENSE](LICENSE)). Fonts: SIL Open Font License. Amharic voice clips: made with OmniVoice Amharic (Apache-2.0). Details and caveats: [NOTICE.md](NOTICE.md).
 
-## Team Demtse
+## Team Dimts
 
 - **Newal Elias**, team lead, full stack and pitch
 - **Megdelawit Abrham**, AI and voice

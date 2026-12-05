@@ -16,7 +16,7 @@ sweep(db);
 setInterval(() => sweep(db), 60 * 60 * 1000).unref();
 
 app.listen(port, () => {
-  console.log(`Demtse running on http://localhost:${port}`);
+  console.log(`Dimts running on http://localhost:${port}`);
   console.log(`  Her side (recipe disguise): http://localhost:${port}/`);
   console.log(`  Service inbox:              http://localhost:${port}/inbox.html`);
   console.log(`  USSD simulator:             http://localhost:${port}/ussd.html`);

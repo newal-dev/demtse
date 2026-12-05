@@ -1,4 +1,4 @@
-/* Demtse. One stylesheet for the recipe disguise, the help flow, the service inbox
+/* Dimts. One stylesheet for the recipe disguise, the help flow, the service inbox
    and the USSD simulator. Colours meet WCAG 2.2 AA contrast. */
 @font-face { font-family: 'Noto Sans Ethiopic'; src: url('/fonts/noto-sans-ethiopic-ethiopic-400-normal.woff2') format('woff2'); font-weight: 400; font-display: swap; unicode-range: U+1200-139F, U+2D80-2DDF, U+AB00-AB2F; }
 @font-face { font-family: 'Noto Sans Ethiopic'; src: url('/fonts/noto-sans-ethiopic-ethiopic-700-normal.woff2') format('woff2'); font-weight: 700; font-display: swap; unicode-range: U+1200-139F, U+2D80-2DDF, U+AB00-AB2F; }

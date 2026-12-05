@@ -1,4 +1,4 @@
-// Demtse: the help flow hidden behind "Tips" on a recipe site.
+// Dimts: the help flow hidden behind "Tips" on a recipe site.
 //
 // Safety rules this file keeps (Appendix F of the playbook):
 //  - Nothing is written to the phone: no cookies, localStorage, sessionStorage,

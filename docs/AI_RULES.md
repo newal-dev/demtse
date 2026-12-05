@@ -1,6 +1,6 @@
 # AI with limits
 
-Demtse's "AI" is an **on-device needs sorter** (`public/js/needs.js`). It reads what she types or says, in Amharic, Afaan Oromoo, Tigrinya or English, and decides:
+Dimts's "AI" is an **on-device needs sorter** (`public/js/needs.js`). It reads what she types or says, in Amharic, Afaan Oromoo, Tigrinya or English, and decides:
 
 - which **needs** to show services for: medical, legal, a safe place, someone to talk to (and child protection);
 - whether she is **in danger now** or at risk of **self-harm**, which sends her straight to 991 and 7711;

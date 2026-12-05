@@ -2,7 +2,7 @@
 
 | What | Licence | Notes |
 |---|---|---|
-| Demtse code | MIT | `LICENSE` |
+| Dimts code | MIT | `LICENSE` |
 | Express | MIT | npm dependency |
 | Noto Sans Ethiopic font | SIL Open Font License 1.1 | `public/fonts/OFL-NotoSansEthiopic.txt` |
 | Atkinson Hyperlegible font | SIL Open Font License 1.1 | `public/fonts/OFL-AtkinsonHyperlegible.txt` |

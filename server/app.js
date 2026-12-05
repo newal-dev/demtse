@@ -1,4 +1,4 @@
-// Demtse server. Build with createApp({ db }) so tests can use an in-memory database.
+// Dimts server. Build with createApp({ db }) so tests can use an in-memory database.
 import express from 'express';
 import { randomBytes, createHmac, scryptSync, timingSafeEqual, createHash } from 'node:crypto';
 import { fileURLToPath } from 'node:url';

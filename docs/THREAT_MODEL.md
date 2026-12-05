@@ -2,7 +2,7 @@
 
 **Main danger:** an abuser or family member who checks her phone, or a phone the family shares. Second: someone who gets into our server. Third: someone who forces her to show what she did.
 
-| What could expose her | What Demtse does | Checked by |
+| What could expose her | What Dimts does | Checked by |
 |---|---|---|
 | The site's name or icon on her phone | Title, icon, app name and first screen are a recipe site ("የቤት ምግብ አሰራር · Home Recipes") | `tests/e2e.test.js`: first screen contains no help words |
 | Browser history | During the whole flow the address never changes, so history keeps one recipe entry. Quick exit uses `location.replace`, so Back does not return. The welcome screen suggests a private tab | e2e: `history.length` unchanged, URL stays `/` |

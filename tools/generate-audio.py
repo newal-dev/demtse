@@ -2,7 +2,7 @@
 # Usage: node tools/export-lines.mjs lines.json && python tools/generate-audio.py lines.json public/audio/am work/
 # Needs about 3 GB of disk for the model and roughly a minute per line on a 4-core CPU (much faster on a GPU).
 # Put a reference clip of the chosen voice at work/ref.wav (it must say REF_TEXT), or let the script pick one.
-# Generate Demtse's Amharic clips with OmniVoice Amharic (Apache-2.0), one consistent voice.
+# Generate Dimts's Amharic clips with OmniVoice Amharic (Apache-2.0), one consistent voice.
 import json, sys, os, time, subprocess
 import numpy as np, torch, soundfile as sf
 from omnivoice import OmniVoice, OmniVoiceGenerationConfig

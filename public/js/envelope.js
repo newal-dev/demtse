@@ -1,4 +1,4 @@
-// Demtse envelope encryption. The same file runs in the browser and in Node 20+.
+// Dimts envelope encryption. The same file runs in the browser and in Node 20+.
 //
 // A report is locked on the phone with the partner service's PUBLIC key, so our
 // server only ever stores a sealed box it cannot open. Only the service, holding
