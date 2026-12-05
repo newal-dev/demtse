@@ -157,6 +157,8 @@ button:disabled { opacity: .55; cursor: not-allowed; }
 .say { margin: .5rem 0 1rem; }
 .say .row { display: flex; gap: .5rem; }
 .say .row button { flex: 0 0 auto; }
+.say .row input { flex: 1 1 auto; min-width: 0; }
+.say.area .row .primary { width: auto; margin-top: 0; }
 .replies .reply, .reply { background: var(--warn-bg); color: var(--ink); border-left: 5px solid var(--warn); padding: .6rem .8rem; border-radius: 8px; }
 .reply.urgent { background: var(--urgent-bg); border-left-color: var(--urgent); font-weight: 700; }
 .services { list-style: none; padding: 0; margin: 0 0 1rem; display: grid; gap: .8rem; }

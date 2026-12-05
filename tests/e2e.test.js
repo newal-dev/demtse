@@ -221,6 +221,10 @@ test('"Somewhere else" lets her type her town; it is shown before sending and st
   assert.equal(await page.getByRole('button', { name: 'Somewhere else' }).getAttribute('aria-pressed'), 'true');
   assert.equal(await page.evaluate(() => document.activeElement.id), 'area');
   await axe(page, 'region-other');
+  // The box is wide enough to use, and Ethiopic letters land in order.
+  assert.ok(await page.evaluate(() => document.getElementById('area').getBoundingClientRect().width) > 150);
+  await page.keyboard.type('ድሬዳዋ', { delay: 20 });
+  assert.equal(await page.inputValue('#area'), 'ድሬዳዋ');
   await page.fill('#area', 'Dire Dawa');
   await page.locator('form.area button').click();
   await page.locator('.service').first().waitFor();
