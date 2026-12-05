@@ -1,0 +1,10 @@
+{
+  "name": "Home Recipes",
+  "short_name": "Recipes",
+  "description": "Simple Ethiopian home recipes.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fbf6ef",
+  "theme_color": "#7a3b12",
+  "icons": [{ "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}

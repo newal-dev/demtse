@@ -1,0 +1,27 @@
+{
+  "name": "demtse",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Demtse (\u12f5\u121d\u1345, 'voice'): a hidden, voice-first way for women in Ethiopia to safely reach GBV support. BRUH-Enat 2026, Track 01.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning server/index.js",
+    "dev": "SEED_DEMO=true node --disable-warning=ExperimentalWarning --watch server/index.js",
+    "test": "npm run -s check && node --disable-warning=ExperimentalWarning --test tests/needs.test.js tests/envelope.test.js tests/api.test.js tests/ussd.test.js",
+    "test:e2e": "node --disable-warning=ExperimentalWarning --test --test-concurrency=1 tests/e2e.test.js",
+    "test:all": "npm test && npm run test:e2e",
+    "audio:check": "node tools/check-audio.mjs",
+    "check": "node -e \"const {execFileSync}=require('child_process');for(const f of require('fs').readdirSync('public/js'))execFileSync(process.execPath,['--check','public/js/'+f],{stdio:'inherit'})\""
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  },
+  "devDependencies": {
+    "axe-core": "^4.10.2",
+    "playwright": "1.63.0"
+  }
+}

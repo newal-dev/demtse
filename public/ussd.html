@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en" translate="no">
+<head>
+  <meta charset="utf-8">
+  <meta name="google" content="notranslate">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Demtse · USSD simulator</title>
+  <meta name="referrer" content="no-referrer">
+  <link rel="icon" href="/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.css">
+  <script type="module" src="/js/ussd-sim.js"></script>
+</head>
+<body>
+  <main id="main">
+    <h1>USSD simulator</h1>
+    <p>For basic phones. This page sends the same requests a mobile network sends (Africa’s Talking format) to our <code>/ussd</code> endpoint. For launch, the menu runs on a short code through Ethio Telecom or Safaricom Ethiopia.</p>
+    <div class="phone">
+      <label for="msisdn">Phone number (made up)</label>
+      <input id="msisdn" value="+251900000000" inputmode="tel" autocomplete="off">
+      <div class="row"><button type="button" id="dial">Dial *7711#</button></div>
+      <div class="display" id="display" role="status" aria-live="polite">Press “Dial *7711#”.</div>
+      <form id="reply-form" autocomplete="off">
+        <label for="reply" class="visually-hidden">Reply</label>
+        <input id="reply" inputmode="numeric" aria-label="Reply" disabled>
+        <button type="submit" id="send" disabled>Send</button>
+      </form>
+      <div class="row"><button type="button" class="cancel" id="cancel">Cancel</button></div>
+    </div>
+  </main>
+</body>
+</html>

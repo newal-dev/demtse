@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en" translate="no">
+<head>
+  <meta charset="utf-8">
+  <meta name="google" content="notranslate">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Demtse · Service directory</title>
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.css">
+  <script type="module" src="/js/directory.js"></script>
+</head>
+<body class="inbox directory">
+  <header class="inbox-head">
+    <div class="inbox-head-inner">
+      <div class="inbox-brand">
+        <strong>Demtse <span lang="am">ድምፅ</span></strong>
+        <span>Service directory · <span lang="am">የአገልግሎት ማውጫ</span></span>
+      </div>
+      <div class="inbox-head-right">
+        <button type="button" id="print">Print a paper copy</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="inbox-top">
+      <h1>Where to refer a survivor</h1>
+      <p class="note" id="checked-on"></p>
+    </div>
+    <p class="note dir-intro">For community workers and service staff. Works without internet once opened. Every entry shows where it came from and whether two or more sources confirm it. Call to confirm the ones marked “not yet confirmed” before you refer someone.</p>
+
+    <form class="dir-filters" id="filters" role="search">
+      <div>
+        <label for="f-region">Region</label>
+        <select id="f-region"></select>
+      </div>
+      <div>
+        <label for="f-need">Need</label>
+        <select id="f-need"></select>
+      </div>
+      <div class="dir-search">
+        <label for="f-q">Search</label>
+        <input id="f-q" type="search" autocomplete="off" placeholder="7711, shelter, Dessie…">
+      </div>
+      <div class="dir-check">
+        <input id="f-confirmed" type="checkbox">
+        <label for="f-confirmed">Confirmed only</label>
+      </div>
+    </form>
+
+    <p class="note" id="count" role="status" aria-live="polite"></p>
+    <ul class="dir-list" id="list"></ul>
+
+    <section class="panel">
+      <h2>Emergency numbers</h2>
+      <p><strong>991</strong> police (Addis Ababa) · <strong>907</strong> ambulance (Addis Ababa) · <strong>7711</strong> free legal help line (EWLA), Amharic, Afaan Oromoo, Tigrinya</p>
+      <p class="note">Never share a survivor’s details with a service without her consent.</p>
+    </section>
+  </main>
+</body>
+</html>

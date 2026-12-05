@@ -1,0 +1,17 @@
+# One-click deploy on Render (free plan). The name is neutral on purpose: the web
+# address is part of the disguise. The free plan's disk is temporary, so the
+# demo data is re-created on every restart; use a paid disk for a real pilot.
+# When creating the Blueprint, pick the main branch.
+services:
+  - type: web
+    name: home-recipes
+    runtime: docker
+    plan: free
+    healthCheckPath: /healthz
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: SEED_DEMO
+        value: "true"
+      - key: RECEIPT_PEPPER
+        generateValue: true

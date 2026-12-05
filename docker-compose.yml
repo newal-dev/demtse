@@ -1,0 +1,13 @@
+services:
+  demtse:
+    build: .
+    ports:
+      - "3000:3000"
+    environment:
+      # Local demo over plain http: secure cookies need https.
+      NODE_ENV: development
+      SEED_DEMO: "true"
+    volumes:
+      - demtse-data:/app/data
+volumes:
+  demtse-data:

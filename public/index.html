@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="am" translate="no">
+<head>
+  <meta charset="utf-8">
+  <meta name="google" content="notranslate">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>የቤት ምግብ አሰራር</title>
+  <meta name="description" content="ቀላል የኢትዮጵያ የቤት ምግብ አሰራሮች።">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#7a3b12">
+  <link rel="icon" href="/icon.svg" type="image/svg+xml">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="stylesheet" href="/css/style.css">
+  <script type="module" src="/js/site.js"></script>
+  <script type="module" src="/js/app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main" data-en="Skip to content">ወደ ዋናው ይዘት</a>
+
+  <!-- ===================== THE DISGUISE: a real, working recipe site ===================== -->
+  <div id="recipes">
+    <header class="site-head">
+      <div class="site-head-inner">
+        <a class="brand" href="/">
+          <img src="/icon.svg" alt="" width="40" height="40">
+          <span><strong data-en="Home Recipes">የቤት ምግብ አሰራር</strong><small data-en="Simple Ethiopian cooking">ቀላል የኢትዮጵያ ምግቦች</small></span>
+        </a>
+        <nav aria-label="ዋና">
+          <button type="button" class="linkish" id="nav-recipes" data-en="Recipes">የምግብ አሰራሮች</button>
+          <a href="#saved" data-en="Saved">የተቀመጠ</a>
+          <button type="button" class="linkish" id="open-tips" data-en="Tips">ምክሮች</button>
+          <button type="button" class="linkish lang" id="lang-toggle" lang="en">English</button>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main" tabindex="-1">
+      <div id="home">
+        <section class="hero" id="hero" aria-labelledby="hero-h"></section>
+
+        <div class="finder">
+          <div class="search">
+            <label for="recipe-search" data-en="Search recipes">የምግብ አሰራር ፈልጊ</label>
+            <input id="recipe-search" type="search" autocomplete="off" placeholder="ሽሮ፣ ምስር፣ ዶሮ…" data-en-ph="shiro, misir, doro…">
+          </div>
+          <div class="chips-row" id="chips" role="group" aria-label="ምድብ"></div>
+        </div>
+
+        <h2 id="all-recipes" class="section-h" data-en="All recipes">ሁሉም የምግብ አሰራሮች</h2>
+        <div class="cards" id="cards"></div>
+        <p id="search-none" class="note" hidden></p>
+      </div>
+
+      <section id="recipe-view" class="recipe-view" hidden aria-labelledby="rv-title"></section>
+
+      <section class="code-box" id="saved" aria-labelledby="code-h">
+        <h2 id="code-h" data-en="Saved recipe">የተቀመጠ የምግብ አሰራር</h2>
+        <p class="note" data-en="Have a recipe code? Enter it here.">የምግብ አሰራር ኮድ ካለሽ እዚህ አስገቢ።</p>
+        <form id="code-form" autocomplete="off">
+          <label for="code-in" data-en="8-digit code">ባለ 8 አሃዝ ኮድ</label>
+          <input id="code-in" name="code" inputmode="numeric" autocomplete="off" maxlength="9" pattern="[0-9 ]*" required>
+          <label for="pin-in" data-en="Secret number (if you chose one)">ሚስጥራዊ ቁጥር (ከመረጥሽ)</label>
+          <input id="pin-in" name="pin" type="password" inputmode="numeric" autocomplete="off" maxlength="4" pattern="[0-9]*">
+          <button type="submit" data-en="Find">ፈልጊ</button>
+          <p id="code-msg" class="note" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-foot">
+      <div class="site-foot-inner">
+        <p><strong data-en="Home Recipes">የቤት ምግብ አሰራር</strong></p>
+        <p data-en="Simple Ethiopian cooking for every day.">ቀላል የኢትዮጵያ ምግቦች ለየቀኑ።</p>
+        <details class="credits">
+          <summary data-en="Photo credits">የፎቶ ምንጮች</summary>
+          <p class="note" data-en="Photos from Wikimedia Commons, cropped and resized, used under their Creative Commons licences.">ፎቶዎቹ ከዊኪሚዲያ ኮመንስ የተወሰዱ ሲሆን ተቆርጠውና መጠናቸው ተቀይሮ በCreative Commons ፈቃዳቸው መሰረት ጥቅም ላይ ውለዋል።</p>
+          <ul id="credits"></ul>
+        </details>
+        <p class="note">© 2026</p>
+      </div>
+    </footer>
+  </div>
+
+  <!-- ===================== THE HELP FLOW (Demtse) ===================== -->
+  <div id="help" hidden>
+    <div class="help-bar">
+      <span class="help-name" aria-hidden="true">ምክሮች</span>
+      <button type="button" class="exit" id="exit-btn" data-t="close">ዝጋ</button>
+    </div>
+    <main id="screen" class="screen" tabindex="-1" aria-live="polite"></main>
+  </div>
+
+  <noscript><p class="note">ይህ ገጽ JavaScript ያስፈልገዋል። ነፃ የእርዳታ መስመር፦ 7711</p></noscript>
+</body>
+</html>

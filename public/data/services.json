@@ -1,0 +1,331 @@
+{
+  "checkedOn": "2026-12-01",
+  "note": "Status 'confirmed' = two or more official or international sources agree. 'unconfirmed' = one directory listing; call before relying on it. Never add 6388 (Alegnta hotline): it closed in 2025.",
+  "services": [
+    {
+      "id": "ewla-7711",
+      "name": {
+        "en": "Free legal help line (EWLA)",
+        "am": "ነፃ የሕግ እርዳታ መስመር (EWLA)",
+        "om": "Sarara gargaarsa seeraa bilisaa (EWLA)",
+        "ti": "ነጻ መስመር ሕጋዊ ሓገዝ (EWLA)"
+      },
+      "phone": "7711",
+      "tollFree": true,
+      "needs": [
+        "legal",
+        "talk",
+        "safe",
+        "danger",
+        "child"
+      ],
+      "regions": [
+        "*"
+      ],
+      "offers": {
+        "en": "Free legal advice and counselling, referral to shelters. Amharic, Afaan Oromoo, Tigrinya.",
+        "am": "ነፃ የሕግ ምክርና የምክር አገልግሎት፣ ወደ መጠለያ ማስተላለፍ። በአማርኛ፣ በአፋን ኦሮሞ፣ በትግርኛ።"
+      },
+      "status": "confirmed",
+      "source": "UNFPA Ethiopia; US State Department travel advisory",
+      "partner": true
+    },
+    {
+      "id": "police-991",
+      "name": {
+        "en": "Police (Addis Ababa)",
+        "am": "ፖሊስ (አዲስ አበባ)",
+        "om": "Poolisii (Finfinnee)",
+        "ti": "ፖሊስ (ኣዲስ ኣበባ)"
+      },
+      "phone": "991",
+      "alt": "+251 11 111 0111",
+      "tollFree": true,
+      "needs": [
+        "danger"
+      ],
+      "regions": [
+        "addis"
+      ],
+      "offers": {
+        "en": "Emergency police.",
+        "am": "የአደጋ ጊዜ ፖሊስ።"
+      },
+      "status": "confirmed",
+      "source": "US State Department travel advisory"
+    },
+    {
+      "id": "ambulance-907",
+      "name": {
+        "en": "Ambulance (Ethiopian Red Cross, Addis Ababa)",
+        "am": "አምቡላንስ (ቀይ መስቀል፣ አዲስ አበባ)",
+        "om": "Ambulaansii (Finfinnee)",
+        "ti": "ኣምቡላንስ (ኣዲስ ኣበባ)"
+      },
+      "phone": "907",
+      "tollFree": true,
+      "needs": [
+        "medical",
+        "danger"
+      ],
+      "regions": [
+        "addis"
+      ],
+      "offers": {
+        "en": "Emergency transport. Unreliable outside big cities.",
+        "am": "የአደጋ ጊዜ ማጓጓዣ። ከትላልቅ ከተሞች ውጭ አስተማማኝ ላይሆን ይችላል።"
+      },
+      "status": "confirmed",
+      "source": "US State Department travel advisory"
+    },
+    {
+      "id": "osc-addis",
+      "name": {
+        "en": "One-stop centre, Addis Ababa (Gandhi Memorial and Menelik II hospitals)",
+        "am": "የአንድ ማዕከል አገልግሎት፣ አዲስ አበባ (ጋንዲ መታሰቢያ እና ዳግማዊ ምኒልክ ሆስፒታሎች)",
+        "om": "Giddugala tajaajila tokkoo, Finfinnee",
+        "ti": "ሓደ-ማእከል ኣገልግሎት፣ ኣዲስ ኣበባ"
+      },
+      "phone": null,
+      "walkIn": true,
+      "needs": [
+        "medical",
+        "legal",
+        "safe",
+        "talk",
+        "child"
+      ],
+      "regions": [
+        "addis"
+      ],
+      "offers": {
+        "en": "Medical care, counselling, short-term safe space, police (Child and Women Protection Unit), legal help.",
+        "am": "ሕክምና፣ የምክር አገልግሎት፣ ለአጭር ጊዜ ደህንነቱ የተጠበቀ ቦታ፣ ፖሊስ (የሕፃናትና ሴቶች ጥበቃ ክፍል)፣ የሕግ እርዳታ።"
+      },
+      "status": "unconfirmed",
+      "source": "UNHCR Ethiopia help page"
+    },
+    {
+      "id": "osc-dessie",
+      "name": {
+        "en": "One-stop centre, Dessie",
+        "am": "የአንድ ማዕከል አገልግሎት፣ ደሴ",
+        "om": "Giddugala tajaajila tokkoo, Dessee",
+        "ti": "ሓደ-ማእከል ኣገልግሎት፣ ደሴ"
+      },
+      "phone": null,
+      "walkIn": true,
+      "needs": [
+        "medical",
+        "legal",
+        "talk",
+        "child"
+      ],
+      "regions": [
+        "amhara"
+      ],
+      "offers": {
+        "en": "Medical, legal and psychosocial services.",
+        "am": "የሕክምና፣ የሕግ እና የሥነ-ልቦና አገልግሎቶች።"
+      },
+      "status": "confirmed",
+      "source": "Government of Ethiopia and UNICEF (ReliefWeb)"
+    },
+    {
+      "id": "osc-dubti",
+      "name": {
+        "en": "One-stop centre, Dubti General Hospital",
+        "am": "የአንድ ማዕከል አገልግሎት፣ ዱብቲ ሆስፒታል",
+        "om": "Giddugala tajaajila tokkoo, Dubtii",
+        "ti": "ሓደ-ማእከል ኣገልግሎት፣ ዱብቲ"
+      },
+      "phone": null,
+      "walkIn": true,
+      "needs": [
+        "medical",
+        "legal",
+        "talk",
+        "child"
+      ],
+      "regions": [
+        "afar"
+      ],
+      "offers": {
+        "en": "Medical care, mental health support, legal assistance.",
+        "am": "ሕክምና፣ የአእምሮ ጤና ድጋፍ፣ የሕግ እርዳታ።"
+      },
+      "status": "unconfirmed",
+      "source": "Amref Health Africa"
+    },
+    {
+      "id": "osc-jinka",
+      "name": {
+        "en": "One-stop centre, Jinka General Hospital",
+        "am": "የአንድ ማዕከል አገልግሎት፣ ጂንካ ሆስፒታል",
+        "om": "Giddugala tajaajila tokkoo, Jinkaa",
+        "ti": "ሓደ-ማእከል ኣገልግሎት፣ ጂንካ"
+      },
+      "phone": null,
+      "walkIn": true,
+      "needs": [
+        "medical",
+        "legal",
+        "talk",
+        "child"
+      ],
+      "regions": [
+        "south"
+      ],
+      "offers": {
+        "en": "Medical, legal and psychosocial services.",
+        "am": "የሕክምና፣ የሕግ እና የሥነ-ልቦና አገልግሎቶች።"
+      },
+      "status": "unconfirmed",
+      "source": "Amref Health Africa (2022)"
+    },
+    {
+      "id": "osc-bulehora",
+      "name": {
+        "en": "One-stop centre, Bule Hora Teaching Hospital",
+        "am": "የአንድ ማዕከል አገልግሎት፣ ቡሌ ሆራ ሆስፒታል",
+        "om": "Giddugala tajaajila tokkoo, Bulee Horaa",
+        "ti": "ሓደ-ማእከል ኣገልግሎት፣ ቡለ ሆራ"
+      },
+      "phone": null,
+      "walkIn": true,
+      "needs": [
+        "medical",
+        "talk",
+        "child"
+      ],
+      "regions": [
+        "oromia"
+      ],
+      "offers": {
+        "en": "Medical care, psychosocial support, reproductive health care.",
+        "am": "ሕክምና፣ የሥነ-ልቦና ድጋፍ፣ የሥነ-ተዋልዶ ጤና።"
+      },
+      "status": "unconfirmed",
+      "source": "UNFPA"
+    },
+    {
+      "id": "ewla-office",
+      "name": {
+        "en": "EWLA office (Ethiopian Women Lawyers Association)",
+        "am": "የኢትዮጵያ ሴቶች የሕግ ባለሙያዎች ማኅበር (EWLA) ቢሮ",
+        "om": "Waajjira EWLA",
+        "ti": "ቤት ጽሕፈት EWLA"
+      },
+      "phone": "+251 11 122 3777",
+      "alt": "+251 11 122 3778",
+      "needs": [
+        "legal"
+      ],
+      "regions": [
+        "addis"
+      ],
+      "offers": {
+        "en": "Legal aid, counselling, shelter referral.",
+        "am": "የሕግ እርዳታ፣ ምክር፣ ወደ መጠለያ ማስተላለፍ።"
+      },
+      "status": "unconfirmed",
+      "source": "Directory listing (undated)"
+    },
+    {
+      "id": "awsad",
+      "name": {
+        "en": "AWSAD (Association for Women's Sanctuary and Development)",
+        "am": "አውሳድ (የሴቶች መጠለያና ልማት ማኅበር)",
+        "om": "AWSAD",
+        "ti": "AWSAD"
+      },
+      "phone": "+251 11 551 7889",
+      "needs": [
+        "safe",
+        "legal",
+        "medical",
+        "talk"
+      ],
+      "regions": [
+        "addis"
+      ],
+      "offers": {
+        "en": "Shelter, legal help, medical care, counselling, skills training.",
+        "am": "መጠለያ፣ የሕግ እርዳታ፣ ሕክምና፣ ምክር፣ የሙያ ስልጠና።"
+      },
+      "status": "unconfirmed",
+      "source": "Directory listing (undated)"
+    },
+    {
+      "id": "aawa",
+      "name": {
+        "en": "Addis Ababa Women's Association",
+        "am": "የአዲስ አበባ ሴቶች ማኅበር",
+        "om": "Waldaa Dubartoota Finfinnee",
+        "ti": "ማሕበር ደቂ ኣንስትዮ ኣዲስ ኣበባ"
+      },
+      "phone": "+251 11 123 5656",
+      "needs": [
+        "safe",
+        "talk",
+        "legal"
+      ],
+      "regions": [
+        "addis"
+      ],
+      "offers": {
+        "en": "Shelter, counselling, legal aid.",
+        "am": "መጠለያ፣ ምክር፣ የሕግ እርዳታ።"
+      },
+      "status": "unconfirmed",
+      "source": "Directory listing (undated)"
+    },
+    {
+      "id": "msi-8844",
+      "name": {
+        "en": "MSI help line (Marie Stopes)",
+        "am": "የMSI (ማሪ ስቶፕስ) የእርዳታ መስመር",
+        "om": "Sarara gargaarsaa MSI (Marie Stopes)",
+        "ti": "መስመር ሓገዝ MSI (Marie Stopes)"
+      },
+      "phone": "8844",
+      "needs": [
+        "medical"
+      ],
+      "regions": [
+        "*"
+      ],
+      "offers": {
+        "en": "Sexual and reproductive health.",
+        "am": "የሥነ-ተዋልዶና የወሲብ ጤና።"
+      },
+      "status": "confirmed",
+      "source": "UN Women session deck, BRUH-Enat (Nov 30, 2026)"
+    },
+    {
+      "id": "police-cwpu",
+      "name": {
+        "en": "Police Child and Women Protection Unit",
+        "am": "የፖሊስ የሕፃናትና ሴቶች ጥበቃ ክፍል",
+        "om": "Kutaa Eegumsa Daa'immanii fi Dubartootaa Poolisii",
+        "ti": "ክፍሊ ሓለዋ ቆልዑን ደቂ ኣንስትዮን ፖሊስ"
+      },
+      "phone": null,
+      "walkIn": true,
+      "needs": [
+        "child",
+        "danger",
+        "legal"
+      ],
+      "regions": [
+        "*"
+      ],
+      "offers": {
+        "en": "Takes reports of violence against women and children. At your local police station.",
+        "am": "በሴቶችና በሕፃናት ላይ የሚደርስ ጥቃትን ሪፖርት ይቀበላል። በአካባቢሽ ፖሊስ ጣቢያ።"
+      },
+      "status": "unconfirmed",
+      "source": "General (find the nearest station)"
+    }
+  ]
+}
