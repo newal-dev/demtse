@@ -97,7 +97,7 @@ export const T = {
   shareRegion: { en: 'Region', am: 'ክልል', om: 'Naannoo', ti: 'ክልል' },
   shareCall: { en: 'Call-back', am: 'መልሶ መደወያ', om: 'Deebisanii bilbiluu', ti: 'ምድዋል' },
   noName: { en: 'No name needed.', am: 'ስም አያስፈልግም።', om: 'Maqaan hin barbaachisu.', ti: 'ስም ኣየድልን።' },
-  locked: { en: 'Locked on your phone before sending. Only {service} can open it. Deleted after 30 days.', am: 'ከመላኩ በፊት በስልክሽ ላይ ይቆለፋል። ሊከፍተው የሚችለው {service} ብቻ ነው። ከ30 ቀን በኋላ ይጠፋል።', om: 'Osoo hin ergamin dura bilbila kee irratti cufama. Kan banuu danda’u {service} qofa. Guyyaa 30 booda ni haqama.', ti: 'ቅድሚ ምልኣኹ ኣብ ስልክኺ ይዕጾ። ክኸፍቶ ዝኽእል {service} ጥራይ እዩ። ድሕሪ 30 መዓልቲ ይድምሰስ።' },
+  locked: { en: 'What you send is locked on your phone before it leaves. Only {service} can open it. Even we cannot read it. It is deleted after 30 days.', am: 'የምትልኪው መረጃ ከስልክሽ ሳይወጣ በሚስጥር ይቆለፋል። ሊከፍተው የሚችለው {service} ብቻ ነው። እኛም ማንበብ አንችልም። ከ30 ቀን በኋላ ይጠፋል።', om: 'Wanti ati ergitu osoo bilbila kee irraa hin ba’in iccitiidhaan cufama. Kan banuu danda’u {service} qofa. Nuti illee dubbisuu hin dandeenyu. Guyyaa 30 booda ni haqama.', ti: 'እትሰድዮ ሓበሬታ ካብ ስልክኺ ከይወጸ ብምስጢር ይዕጾ። ክኸፍቶ ዝኽእል {service} ጥራይ እዩ። ንሕና እውን ከነንብቦ ኣይንኽእልን። ድሕሪ 30 መዓልቲ ይድምሰስ።' },
   agree: { en: 'I agree. Send it.', am: 'እስማማለሁ። ይላክ።', om: 'Nan walii gala. Haa ergamu.', ti: 'ይሰማማዕ እየ። ይለኣኽ።' },
   pinQ: { en: 'Choose a 4-digit secret number (optional)', am: 'ባለ 4 አሃዝ ሚስጥራዊ ቁጥር ምረጪ (ካልፈለግሽ ተዪው)', om: 'Lakkoofsa dhoksaa dijiitii 4 filadhu (filannoo)', ti: 'ናይ 4 ኣሃዝ ምስጢራዊ ቁጽሪ ምረጺ (ኣማራጺ)' },
   pinHint: { en: 'Without it, your code only shows recipes.', am: 'ያለሱ ኮድሽ የምግብ አሰራር ብቻ ያሳያል።', om: 'Isa malee koodiin kee qophii nyaataa qofa agarsiisa.', ti: 'ብዘይኡ ኮድኪ ኣሰራርሓ መግቢ ጥራይ የርኢ።' },

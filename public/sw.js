@@ -1,7 +1,7 @@
 // Offline support. Caches only the recipe site, the app code, the fonts and the
 // Amharic clips: never anything she types, and never API answers.
 // The quick exit (/exit) wipes this cache too (Clear-Site-Data: "storage").
-const CACHE = 'recipes-v14'
+const CACHE = 'recipes-v15'
 const SHELL = [
   '/', '/index.html', '/css/style.css', '/icon.svg', '/manifest.webmanifest', '/data/services.json',
   '/js/app.js', '/js/i18n.js', '/js/needs.js', '/js/envelope.js', '/js/voice.js',
