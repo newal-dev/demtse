@@ -32,6 +32,7 @@ const state = {
   flags: {},
   replies: [],
   region: null,
+  areaNote: '', // typed town or area, only when she picks "Somewhere else"
   callback: null, // { when, phone }
   pin: '',
   services: null,
@@ -215,9 +216,23 @@ function showNeeds() {
 }
 
 function showRegion() {
-  screen('regionQ', h('div', { class: 'grid two' },
-    REGIONS.map((r) => choice(tr(r), () => { state.region = r; showResults(); }, { 'aria-pressed': String(state.region === r) }))),
-  { listenKeys: REGIONS, backTo: showNeeds });
+  const other = state.region === 'other';
+  // "Somewhere else" opens a box for her town or area (optional). It travels inside the locked request.
+  const area = h('input', { id: 'area', type: 'text', autocomplete: 'off', spellcheck: 'false', maxlength: '60', lang: state.lang, 'aria-describedby': 'area-hint', value: state.areaNote || null });
+  const areaForm = other ? h('form', { class: 'say area', onsubmit: (e) => { e.preventDefault(); state.areaNote = area.value.trim().slice(0, 60); showResults(); } },
+    h('label', { for: 'area' }, tr('areaQ')),
+    h('p', { class: 'note', id: 'area-hint' }, tr('areaHint')),
+    h('div', { class: 'row' }, area, h('button', { type: 'submit', class: 'primary' }, tr('next')))) : null;
+  screen('regionQ', [
+    h('div', { class: 'grid two' }, REGIONS.map((r) => choice(tr(r), () => {
+      state.region = r;
+      if (r === 'other') { showRegion(); return; }
+      state.areaNote = '';
+      showResults();
+    }, { 'aria-pressed': String(state.region === r) }))),
+    ...(areaForm ? [areaForm] : []),
+  ], { listenKeys: other ? [...REGIONS, 'areaQ', 'areaHint'] : REGIONS, backTo: showNeeds });
+  if (other) area.focus();
 }
 
 function serviceCard(s) {
@@ -313,7 +328,7 @@ function showConsent(partner) {
   send.addEventListener('click', () => doSend(partner, send, status));
   const shared = [
     `${tr('shareNeeds')}: ${[...state.needs].filter((n) => NEEDS.includes(n)).map((n) => tr(n)).join(', ')}`,
-    `${tr('shareRegion')}: ${tr(state.region)}`,
+    `${tr('shareRegion')}: ${tr(state.region)}${state.region === 'other' && state.areaNote ? ` (${state.areaNote})` : ''}`,
     `${tr('shareCall')}: ${tr(state.callback.when)}, ${state.callback.phone}`,
   ];
   screen('willShare', [
@@ -332,6 +347,7 @@ async function doSend(partner, button, status) {
   const payload = {
     v: 1, channel: 'web', lang: state.lang,
     needs: [...state.needs], region: state.region, danger: Boolean(state.flags.danger),
+    areaNote: state.region === 'other' && state.areaNote ? state.areaNote : undefined,
     callback: state.callback, createdAt: new Date().toISOString(),
   };
   try {

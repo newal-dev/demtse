@@ -207,6 +207,39 @@ test('USSD simulator: recipe menu, then help in English', async () => {
   await page.context().close();
 });
 
+test('"Somewhere else" lets her type her town; it is shown before sending and stored only locked', async () => {
+  const page = await newPage();
+  await page.goto(ctx.base);
+  await page.click('#open-tips');
+  await page.getByRole('button', { name: 'English' }).click();
+  await page.getByRole('button', { name: 'Start' }).click();
+  await page.getByRole('button', { name: 'No' }).click();
+  await page.getByRole('button', { name: /Legal help/ }).click();
+  await page.getByRole('button', { name: 'Next' }).last().click();
+  assert.equal(await page.locator('#area').count(), 0);
+  await page.getByRole('button', { name: 'Somewhere else' }).click();
+  assert.equal(await page.getByRole('button', { name: 'Somewhere else' }).getAttribute('aria-pressed'), 'true');
+  assert.equal(await page.evaluate(() => document.activeElement.id), 'area');
+  await axe(page, 'region-other');
+  await page.fill('#area', 'Dire Dawa');
+  await page.locator('form.area button').click();
+  await page.locator('.service').first().waitFor();
+  // Back keeps what she typed.
+  await page.getByRole('button', { name: /Back/ }).click();
+  assert.equal(await page.inputValue('#area'), 'Dire Dawa');
+  await page.locator('form.area button').click();
+  await page.getByRole('button', { name: 'Yes, ask them to call me' }).click();
+  await page.getByRole('button', { name: 'Morning' }).click();
+  await page.fill('#phone', '0911 55 66 77');
+  await page.getByRole('button', { name: 'Next' }).click();
+  assert.match(await page.locator('.shared').innerText(), /Region: Somewhere else \(Dire Dawa\)/);
+  await page.check('#agree');
+  await page.getByRole('button', { name: 'I agree. Send it.' }).click();
+  await page.locator('.code').waitFor();
+  assert.ok(!JSON.stringify(ctx.db.prepare('SELECT * FROM reports').all()).includes('Dire Dawa'));
+  await page.context().close();
+});
+
 test('a child case shows child-protection services', async () => {
   const page = await newPage();
   await page.goto(ctx.base);

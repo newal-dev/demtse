@@ -62,6 +62,8 @@ export const T = {
   south: { en: 'South Ethiopia', am: 'ደቡብ ኢትዮጵያ', om: 'Itoophiyaa Kibbaa', ti: 'ደቡብ ኢትዮጵያ' },
   sidama: { en: 'Sidama', am: 'ሲዳማ', om: 'Sidaamaa', ti: 'ሲዳማ' },
   other: { en: 'Somewhere else', am: 'ሌላ ቦታ', om: 'Bakka biraa', ti: 'ካልእ ቦታ' },
+  areaQ: { en: 'Town or area (you can leave it empty)', am: 'ከተማ ወይም አካባቢ (ባዶ መተው ትችያለሽ)', om: 'Magaalaa ykn naannoo (duwwaa dhiisuu dandeessa)', ti: 'ከተማ ወይ ከባቢ (ባዶ ክትገድፍዮ ትኽእሊ ኢኺ)' },
+  areaHint: { en: 'Only the service will see this. No name or house number needed.', am: 'ይህን የሚያየው አገልግሎቱ ብቻ ነው። ስም ወይም የቤት ቁጥር አያስፈልግም።', om: 'Kana tajaajilicha qofatu arga. Maqaan ykn lakkoofsi manaa hin barbaachisu.', ti: 'እዚ ዝርእዮ እቲ ኣገልግሎት ጥራይ እዩ። ስም ወይ ቁጽሪ ገዛ ኣየድልን።' },
 
   resultTitle: { en: 'Places that can help you', am: 'ሊረዱሽ የሚችሉ ቦታዎች', om: 'Bakkeewwan si gargaaruu danda’an', ti: 'ክሕግዙኺ ዝኽእሉ ቦታታት' },
   free: { en: 'Free', am: 'ነፃ', om: 'Bilisa', ti: 'ነጻ' },
@@ -83,7 +85,7 @@ export const T = {
   callbackOffer: { en: 'Do you want a trained person to call you back?', am: 'የሰለጠነ ሰው መልሶ እንዲደውልልሽ ትፈልጊያለሽ?', om: 'Namni leenji’e deebisee akka siif bilbilu barbaaddaa?', ti: 'ዝሰልጠነ ሰብ ክድውለልኪ ትደልዪ ዶ?' },
   callbackYes: { en: 'Yes, ask them to call me', am: 'አዎ፣ እንዲደውሉልኝ', om: 'Eeyyee, akka natti bilbilan', ti: 'እወ፣ ክድውሉለይ' },
   callbackNo: { en: 'No, I will call myself', am: 'አይ፣ ራሴ እደውላለሁ', om: 'Lakki, ofii kootiin nan bilbila', ti: 'ኣይፋል፣ ባዕለይ ክድውል እየ' },
-  callbackQ: { en: 'When is it safe to call you?', am: 'መቼ ብንደውልልሽ ደህና ነው?', om: 'Yoom yoo siif bilbille nagaa dha?', ti: 'መዓስ እንተደወልናልኪ ውሑስ እዩ?' },
+  callbackQ: { en: 'When is it safe to call you?', am: 'መቼ ብንደውልልሽ ይሻልሻል?', om: 'Yoom yoo siif bilbille nagaa dha?', ti: 'መዓስ እንተደወልናልኪ ውሑስ እዩ?' },
   morning: { en: 'Morning', am: 'ጠዋት', om: 'Ganama', ti: 'ንግሆ' },
   afternoon: { en: 'Afternoon', am: 'ከሰዓት', om: 'Waaree booda', ti: 'ድሕሪ ቐትሪ' },
   phoneQ: { en: 'Phone number to call', am: 'የሚደወልበት ስልክ ቁጥር', om: 'Lakkoofsa bilbilaa', ti: 'ዝድወለሉ ቁጽሪ ስልኪ' },
@@ -156,5 +158,5 @@ export const SPOKEN_KEYS = [
   'rightsTitle', 'rights1', 'rights2', 'planTitle', 'plan1', 'plan2', 'plan3', 'plan4', 'planNote',
   'status_sent', 'status_seen', 'status_contacted', 'status_referred', 'status_closed',
   'shareNeeds', 'shareRegion', 'shareCall',
-  'addis', 'amhara', 'oromia', 'tigray', 'afar', 'south', 'sidama', 'other',
+  'addis', 'amhara', 'oromia', 'tigray', 'afar', 'south', 'sidama', 'other', 'areaQ', 'areaHint',
 ];
