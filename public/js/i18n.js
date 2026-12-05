@@ -85,6 +85,7 @@ export const T = {
   callbackOffer: { en: 'Do you want a trained person to call you back?', am: 'የሰለጠነ ሰው መልሶ እንዲደውልልሽ ትፈልጊያለሽ?', om: 'Namni leenji’e deebisee akka siif bilbilu barbaaddaa?', ti: 'ዝሰልጠነ ሰብ ክድውለልኪ ትደልዪ ዶ?' },
   callbackYes: { en: 'Yes, ask them to call me', am: 'አዎ፣ እንዲደውሉልኝ', om: 'Eeyyee, akka natti bilbilan', ti: 'እወ፣ ክድውሉለይ' },
   callbackNo: { en: 'No, I will call myself', am: 'አይ፣ ራሴ እደውላለሁ', om: 'Lakki, ofii kootiin nan bilbila', ti: 'ኣይፋል፣ ባዕለይ ክድውል እየ' },
+  referNote: { en: 'This service does not give medical care itself. They will call you and connect you to medical care near you.', am: 'ይህ አገልግሎት ራሱ ሕክምና አይሰጥም። ደውለው በአቅራቢያሽ ካለ የሕክምና አገልግሎት ጋር ያገናኙሻል።', om: 'Tajaajilli kun ofii isaatii yaala hin kennu. Siif bilbilanii tajaajila yaalaa sitti dhiyoo jiru waliin si quunnamsiisu.', ti: 'እዚ ኣገልግሎት ባዕሉ ሕክምና ኣይህብን። ደዊሎም ኣብ ጥቓኺ ምስ ዘሎ ናይ ሕክምና ኣገልግሎት የራኽቡኺ።' },
   callbackQ: { en: 'When is it safe to call you?', am: 'መቼ ብንደውልልሽ ይሻልሻል?', om: 'Yoom yoo siif bilbille nagaa dha?', ti: 'መዓስ እንተደወልናልኪ ውሑስ እዩ?' },
   morning: { en: 'Morning', am: 'ጠዋት', om: 'Ganama', ti: 'ንግሆ' },
   afternoon: { en: 'Afternoon', am: 'ከሰዓት', om: 'Waaree booda', ti: 'ድሕሪ ቐትሪ' },
@@ -158,5 +159,5 @@ export const SPOKEN_KEYS = [
   'rightsTitle', 'rights1', 'rights2', 'planTitle', 'plan1', 'plan2', 'plan3', 'plan4', 'planNote',
   'status_sent', 'status_seen', 'status_contacted', 'status_referred', 'status_closed',
   'shareNeeds', 'shareRegion', 'shareCall',
-  'addis', 'amhara', 'oromia', 'tigray', 'afar', 'south', 'sidama', 'other', 'areaQ', 'areaHint',
+  'addis', 'amhara', 'oromia', 'tigray', 'afar', 'south', 'sidama', 'other', 'areaQ', 'areaHint', 'referNote',
 ];

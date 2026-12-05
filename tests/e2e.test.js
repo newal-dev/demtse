@@ -240,6 +240,35 @@ test('"Somewhere else" lets her type her town; it is shown before sending and st
   await page.context().close();
 });
 
+test('medical only: she can still ask for a call-back, is told she will be referred, and "No" shows medical numbers', async () => {
+  const page = await newPage();
+  await page.goto(ctx.base);
+  await page.click('#open-tips');
+  await page.getByRole('button', { name: 'English' }).click();
+  await page.getByRole('button', { name: 'Start' }).click();
+  await page.getByRole('button', { name: 'No' }).click();
+  await page.getByRole('button', { name: /Medical help/ }).click();
+  await page.getByRole('button', { name: 'Next' }).last().click();
+  await page.getByRole('button', { name: 'Amhara' }).click();
+  await page.locator('.service').first().waitFor();
+  assert.match(await page.locator('.offer .refer-note').innerText(), /connect you to medical care/);
+  // "No, I will call myself": the last screen offers her medical numbers, not the legal line.
+  await page.getByRole('button', { name: 'No, I will call myself' }).click();
+  assert.equal(await page.locator('a[href="tel:7711"]').count(), 0);
+  assert.ok(await page.locator('a[href="tel:8844"]').count() >= 1);
+  await page.getByRole('button', { name: /Back/ }).click();
+  await page.getByRole('button', { name: 'Yes, ask them to call me' }).click();
+  await page.getByRole('button', { name: 'Morning' }).click();
+  await page.fill('#phone', '0911 77 88 99');
+  await page.getByRole('button', { name: 'Next' }).click();
+  await page.locator('.refer-note').waitFor();
+  await axe(page, 'consent-referral');
+  await page.check('#agree');
+  await page.getByRole('button', { name: 'I agree. Send it.' }).click();
+  assert.match((await page.locator('.code').innerText()).replace(/\s/g, ''), /^\d{8}$/);
+  await page.context().close();
+});
+
 test('a child case shows child-protection services', async () => {
   const page = await newPage();
   await page.goto(ctx.base);

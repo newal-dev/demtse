@@ -39,6 +39,8 @@ const state = {
   partners: null,
   code: null,
   pendingSend: null,
+  referral: false, // her request goes to a service that will refer her on (e.g. medical only)
+  lastList: null,
 };
 
 const $ = (sel, root = document) => root.querySelector(sel);
@@ -258,7 +260,12 @@ async function showResults() {
   const list = matchServices(state.services, {
     needs, region: state.region, danger: Boolean(state.flags.danger), noPolice: Boolean(state.flags.noPolice),
   });
-  const partner = partnerFor(list);
+  // A service with an inbox that offers what she asked for; if none does (e.g. medical only), the demo
+  // inbox still takes her request, calls her and refers her on. No one is left without a call-back.
+  const direct = partnerFor(list);
+  const partner = direct || (state.partners || [])[0] || null;
+  state.referral = Boolean(partner && !direct);
+  state.lastList = list;
   const notes = [];
   if (state.flags.child) notes.push('childNote');
   if (state.flags.onlineAbuse) notes.push('onlineAbuse');
@@ -280,6 +287,7 @@ async function showResults() {
     h('ul', { class: 'services' }, list.map(serviceCard)),
     partner ? h('section', { class: 'offer' },
       h('h2', {}, tr('callbackOffer')),
+      state.referral ? h('p', { class: 'refer-note' }, tr('referNote')) : '',
       h('div', { class: 'grid' },
         choice(tr('callbackYes'), () => showCallback(partner), { class: 'choice primary-ish' }),
         choice(tr('callbackNo'), showFinish))) : h('button', { type: 'button', class: 'primary', onclick: showFinish }, tr('done')),
@@ -287,7 +295,7 @@ async function showResults() {
     listenKeys: [...notes,
       ...(rights ? ['rightsTitle', 'rights1', 'rights2'] : []),
       ...(plan ? ['planTitle', 'plan1', 'plan2', 'plan3', 'plan4'] : []),
-      'callbackOffer'],
+      'callbackOffer', ...(state.referral ? ['referNote'] : [])],
     backTo: showRegion,
   });
 }
@@ -334,11 +342,12 @@ function showConsent(partner) {
   screen('willShare', [
     h('p', { class: 'big' }, tr('consentQ', { service: name })),
     h('ul', { class: 'shared' }, shared.map((s) => h('li', {}, s))),
+    state.referral ? h('p', { class: 'refer-note' }, tr('referNote')) : '',
     h('p', {}, tr('noName')),
     h('p', { class: 'lock-note' }, tr('locked', { service: name })),
     h('div', { class: 'tick' }, tick, h('label', { for: 'agree' }, tr('agree'))),
     send, status,
-  ], { listenKeys: ['noName'], backTo: () => showCallback(partner) });
+  ], { listenKeys: ['noName', ...(state.referral ? ['referNote'] : [])], backTo: () => showCallback(partner) });
 }
 
 async function doSend(partner, button, status) {
@@ -406,9 +415,13 @@ function showDeleted() {
 }
 
 function showFinish() {
+  // Her own matches first (e.g. medical numbers for a medical need); 7711 only if none has a phone.
+  const phones = (state.lastList || []).filter((s) => s.phone).slice(0, 3);
   screen('resultTitle', [
     h('p', {}, tr('welcome1')),
-    h('a', { class: 'choice', href: 'tel:7711' }, tr('call7711')),
+    ...(phones.length
+      ? phones.map((s) => h('a', { class: 'choice', href: `tel:${s.phone.replace(/\s/g, '')}` }, `${tr('call')} ${s.phone} · ${s.name[state.lang] || s.name.en}`))
+      : [h('a', { class: 'choice', href: 'tel:7711' }, tr('call7711'))]),
     h('button', { type: 'button', class: 'primary', onclick: quickExit }, tr('done')),
   ], { listenKeys: ['welcome1'], backTo: showResults });
 }
