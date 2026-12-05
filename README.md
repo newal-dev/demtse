@@ -30,7 +30,7 @@ All demo data is synthetic. No real survivor information is collected or used.
 Needs **Node.js 22.13 or newer**. No database server and no API keys: the database is built into Node.
 
 ```sh
-git clone https://github.com/newal-dev/demtse.git && cd demtse
+git clone https://github.com/newal-dev/dimts.git && cd dimts
 npm install
 npm start
 ```
