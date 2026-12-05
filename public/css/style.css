@@ -56,7 +56,7 @@ main { max-width: 44rem; margin: 0 auto; padding: 1rem 1rem 2rem; }
 .hero-text { padding: 1.4rem 1.5rem; display: grid; gap: .55rem; align-content: center; min-width: 0; }
 .hero h1 { font-size: 2.1rem; margin: 0; }
 .hero p { margin: 0; }
-.kicker { color: var(--accent); font-weight: 700; font-size: .9rem; letter-spacing: .03em; margin: 0; }
+.kicker { justify-self: start; background: var(--brand); color: var(--brand-ink); font-weight: 700; font-size: 1.2rem; line-height: 1.3; letter-spacing: .02em; padding: .35rem .95rem; border-radius: 999px; margin: 0 0 .2rem; }
 .btn { display: inline-flex; align-items: center; justify-content: center; min-height: var(--tap); padding: .4rem 1.2rem; border-radius: 12px; background: var(--brand); color: var(--brand-ink); border: 0; font: inherit; font-weight: 700; cursor: pointer; justify-self: start; }
 @media (max-width: 680px) { .hero { grid-template-columns: 1fr; } .hero-photo { min-height: 12rem; max-height: 15rem; } .hero-text { padding: 1rem 1.1rem 1.2rem; } .hero h1 { font-size: 1.7rem; } }
 
